@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "vaultsniper",
+  "version": "${version}",
+  "name": "Vault Sniper",
+  "description": "Auto-clicks an ominous vault when Heavy Core appears.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.vaultsniper.VaultSniper"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
